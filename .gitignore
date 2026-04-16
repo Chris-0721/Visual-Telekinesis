@@ -1,0 +1,20 @@
+# 个人标定数据（每台机器不同，不共享）
+gaze_calibration.npy
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# WorkBuddy 内部目录
+.workbuddy/
